@@ -1,2 +1,7 @@
 curso.env
 node_modules/
+<<<<<<< Updated upstream
+=======
+.env
+.curso-sumas
+>>>>>>> Stashed changes
