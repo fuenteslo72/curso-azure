@@ -6,5 +6,5 @@ metadata:
   name: api-config
 data:
   CORS_ORIGIN: "SWA_URL_CURSO"           # el único origen web autorizado a llamar a la API: tu Static Web App
-  MENSAJE: "Hola desde AKS (alumnoNN)"   # texto que devuelve /api/info
+  MENSAJE: "Hola desde AKS (alumno10)"   # texto que devuelve /api/info
   DATA_FILE: "/app/data/items.json"      # archivo de datos dentro de la imagen

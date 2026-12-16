@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: ACR_LOGIN/alumnoNN/api:v1   # tu imagen del laboratorio 3: registro/repositorio:etiqueta
+        image: acrcursoazure7413.azurecr.io/alumno10/api:v1   # tu imagen del laboratorio 3: registro/repositorio:etiqueta
         ports:
         - containerPort: 3000          # puerto en el que escucha la API dentro del contenedor
         readinessProbe:                # el pod solo recibe tráfico cuando /api/health responde
